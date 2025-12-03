@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">app_presentar</string>
+    <string name="Ttiulo_principal">Bienvenido a mi app</string>
+    <string name="Siguiente">Siguiente</string>
+    <string name="register">Ingrese sus Datos.</string>
+    <string name="Nombre_apellido">Ingrese Nombres y Apellidos</string>
+    <string name="Nombre">Ingrese su nombre</string>
+    <string name="Apellido">Ingrese su Apellido</string>
+    <string name="Apodo">Ingrese su alias</string>
+    <string name="ig_apodo">Ingrese un alias</string>
+    <string name="colegio"> escoja su Colegio</string>
+
+    <string-array name="colegios">colegio
+        <item>San Eduardo</item>
+        <item>Cancha</item>
+        <item>Liceo</item>
+    </string-array>
+
+    <string name="femenino">Femenino</string>
+    <string name="masculino">Maculino</string>
+
+    <string name="ingresar">Ingresar</string>
+    <string name="Titulo_menu">Menu</string>
+
+    <string name="colores">Colores</string>
+    <string name="numeros">Numeros</string>
+    <string name="frutas">Frutas</string>
+    <string name="animales">Animales</string>
+
+
+</resources>
