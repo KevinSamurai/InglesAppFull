@@ -25,7 +25,7 @@
 
     <EditText
 
-        android:id="@+id/etNombre"
+        android:id="@+id/inputNombre"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:hint="@string/Nombre"
@@ -35,7 +35,7 @@
 
     <EditText
 
-        android:id="@+id/etApellido"
+        android:id="@+id/inputApellido"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:hint="@string/Apellido"
@@ -52,7 +52,7 @@
         android:layout_gravity="center" />
 
     <EditText
-        android:id="@+id/etnickname"
+        android:id="@+id/inputApodo"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="center"
@@ -80,7 +80,7 @@
     <RadioGroup
 
         android:layout_marginTop="10dp"
-        android:id="@+id/rgSexo"
+        android:id="@+id/rdGenero"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:orientation="vertical"
