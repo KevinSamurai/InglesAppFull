@@ -23,6 +23,11 @@ public class Manager {
         //abrimos la conexion modo lectura
         db=conexionBD.getReadableDatabase();
     }
+
+    public void closeBd(){
+        db.close();
+    }
+
     //METODO PARA INSERTAR DATOS
 public long insertarDatos(Datos datos){
         openBdWr();
